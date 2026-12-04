@@ -1714,7 +1714,7 @@ dependencies = [
  "tracing",
  "tracing-subscriber",
  "whoami",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
  "xattr",
  "xxhash-rust",
  "zstd",
