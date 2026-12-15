@@ -266,7 +266,7 @@ EXAMPLES:
     # Sync single file
     sy /path/to/file.txt /dest/file.txt
 
-    # Remote sync (SSH)
+    # Remote sync (SSH; server key must already be trusted in ~/.ssh/known_hosts)
     sy /local user@host:/remote
     sy user@host:/remote /local
 
